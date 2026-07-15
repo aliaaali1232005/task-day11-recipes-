@@ -1,0 +1,97 @@
+ * {
+     margin: 0;
+     padding: 0;
+     outline: none;
+     border: none;
+     box-sizing: border-box;
+     position: relative;
+     list-style-type: none;
+     text-decoration: none;
+ }
+
+ body {
+     height: 100svh;
+     max-width: 100svw;
+     font-family: "Story Script", sans-serif;
+     font-weight: 400;
+     font-style: normal;
+ }
+
+ header {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 10px 30px;
+     gap: 10px;
+     background-color: black;
+     flex-wrap: wrap;
+     color: white;
+ }
+
+ nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+ }
+ nav ul a{
+    gap: 20px;
+    color: white;
+
+ }
+main{
+   padding: 10px;
+
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:20px;
+
+ }
+ input{
+    height: 50px;
+    width: 70%;
+    border:2px solid rgb(237, 140, 42);
+    border-radius: 10px;
+    padding: 10px;
+ }
+ .recipe-h2{
+    margin: 10px;
+ }
+  .recipes{
+        margin: 30px;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+          gap: 15px;
+
+      
+  }
+  .card1{
+   display: flex;
+   align-items: center;
+   gap: 15px;
+   border-bottom: 2px solid  rgb(237, 140, 42);
+   padding: 20px;
+
+  }
+.card1 img{
+   border-radius: 50%;
+   width: 250px;
+   height: 250px;
+}
+.d1{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+footer{
+     background-color: black;
+     color: white;
+     text-align: center;
+     padding: 5px;
+}
+a{
+color:  rgb(237, 140, 42);
+}
